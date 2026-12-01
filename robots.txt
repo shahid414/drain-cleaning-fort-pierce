@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap Reference
+Sitemap: https://drain-cleaning-fort-pierce.vercel.app/sitemap.xml
